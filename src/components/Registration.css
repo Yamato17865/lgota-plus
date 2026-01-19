@@ -1,0 +1,51 @@
+.registration-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #00b4db 0%, #0083b0 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.registration-container {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,131,176,0.2);
+  width: 100%;
+  max-width: 450px;
+  border: 2px solid #e0f7fa;
+}
+
+.registration-header h1 {
+  color: #0083b0;
+  margin: 0 0 10px 0;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #0083b0;
+}
+
+.submit-btn {
+  background: #0083b0;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 10px;
+}
+
+.submit-btn:hover {
+  background: #006a8e;
+}
+
+.login-link a {
+  color: #0083b0;
+  text-decoration: none;
+  font-weight: 600;
+}
